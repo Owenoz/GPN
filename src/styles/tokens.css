@@ -1,0 +1,89 @@
+/* ===========================================================
+   Design tokens — GPN DIGITAL GENZ
+   Light: warm paper, lavender bands, charcoal type.
+   Dark:  midnight ground, violet light, paper type.
+   =========================================================== */
+
+:root {
+  /* brand */
+  --black: #101014;
+  --purple: #7138d8;
+  --violet: #a855f7;
+  --pink: #f17bb7;
+  --paper: #faf9f7;
+  --lavender: #f0e9fc;
+
+  /* semantic surfaces */
+  --bg: var(--paper);
+  --bg-alt: var(--lavender);
+  --bg-deep: var(--black);
+  --surface: #ffffff;
+  --surface-soft: rgba(250, 249, 247, 0.6);
+
+  /* type */
+  --text: #101014;
+  --text-muted: #5b5566;
+  --text-body: #4a4453;
+  --text-faint: #6d6677;
+  --on-purple: #faf9f7;
+  --on-purple-muted: rgba(250, 249, 247, 0.76);
+
+  /* lines */
+  --rule: rgba(16, 16, 20, 0.14);
+  --rule-soft: rgba(16, 16, 20, 0.08);
+  --rule-invert: rgba(250, 249, 247, 0.18);
+
+  /* accents */
+  --accent: var(--purple);
+  --accent-hover: #5f2bc2;
+  --accent-warm: var(--pink);
+  --purple-band: #7138d8;
+  --purple-band-hover: #622cc7;
+
+  /* media */
+  --frame: #ded5ef;
+  --hero-frame: #171021;
+
+  /* type families */
+  --serif: 'Petrona', Georgia, 'Times New Roman', serif;
+  --sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* layout */
+  --nav-h: 74px;
+  --shell: 1320px;
+  --gut: 48px;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-mask: cubic-bezier(0.16, 1, 0.3, 1);
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #101014;
+  --bg-alt: #15101e;
+  --surface: #1b1426;
+  --surface-soft: rgba(27, 20, 38, 0.72);
+
+  --text: #faf9f7;
+  --text-muted: #b4acc4;
+  --text-body: #cbc4d8;
+  --text-faint: #9a92ab;
+  --on-purple: #faf9f7;
+  --on-purple-muted: rgba(250, 249, 247, 0.78);
+
+  --rule: rgba(250, 249, 247, 0.16);
+  --rule-soft: rgba(250, 249, 247, 0.09);
+  --rule-invert: rgba(16, 16, 20, 0.2);
+
+  --accent: #b07af9;
+  --accent-hover: #c39bff;
+  --purple-band: #52209f;
+  --purple-band-hover: #5f26b6;
+
+  --frame: #241b32;
+  --hero-frame: #0b0812;
+
+  color-scheme: dark;
+}
