@@ -16,6 +16,7 @@ export const navLinks = [
   { label: 'About', href: '#about' },
   { label: 'Programs', href: '#programs' },
   { label: 'Girl Power', href: '#girl-power' },
+  { label: 'Outreach', href: '#outreach' },
   { label: 'Impact', href: '#impact' },
   { label: 'Gallery', href: '#gallery' },
   { label: 'Contact', href: '#contact' },
@@ -27,9 +28,9 @@ export const hero = {
   sub: "Empowering Uganda's next generation through technology, digital education, innovation and the unstoppable power of girls.",
   meta: ['Kampala, Uganda', 'Girl Power Network'],
   photo: {
-    src: '/images/hero.webp',
-    alt: 'Three young Ugandan women working together at a laptop in a darkened training room',
-    caption: 'Coding club, Kampala',
+    src: '/images/hero/girls-coding-night.webp',
+    alt: 'GPN Digital GenZ girls participating in computer training session',
+    caption: 'Computer training, Kampala',
   },
 }
 
@@ -43,6 +44,7 @@ export const about = {
   ],
   paragraphs: [
     'GPN DIGITAL GENZ is a technology education and girl empowerment organisation working across Uganda. We run practical training in digital skills, coding, robotics and artificial intelligence for young people who have been left out of the digital economy.',
+    'Through partnerships with Sanyu Babies\' Home, Ssebulo Foundation Bulando, and community centres across Uganda, we bring technology education directly to underserved communities. Our programs include holiday bootcamps, sports activities, arts and crafts workshops, and ongoing mentorship.',
     'Learners use real tools, build real projects and meet mentors who work in the industry. For girls, the programme is also a network: a place to keep learning, find work and lead.',
     'Training takes place in schools, community centres and partner labs in Kampala and upcountry districts.',
   ],
@@ -53,12 +55,12 @@ export const about = {
   ],
   photos: [
     {
-      src: '/images/about-1.webp',
-      alt: 'Two secondary schoolgirls in blue uniforms working at a classroom desk, Fatima Yusuf on Unsplash',
+      src: '/images/programs/computer-training-1.webp',
+      alt: 'GPN Digital GenZ computer training session with young participants',
     },
     {
-      src: '/images/about-2.webp',
-      alt: 'Two schoolboys sharing a laptop in a classroom with a purple wall, ROMAN ODINTSOV on Pexels',
+      src: '/images/programs/computer-training-2.webp',
+      alt: 'Girls learning computer skills at GPN Digital GenZ workshop',
     },
   ],
 }
@@ -73,7 +75,7 @@ export const founder = {
     'Technology is the fastest route to opportunity in Uganda. Our job is to make sure girls are on that route early, with the skills and the confidence to stay.',
   bio: 'GPN DIGITAL GENZ was built to connect schools, trainers and partners around one goal: young people, especially girls, leaving our programmes with skills they can use for work.',
   mark: 'Girl Power Network · Kampala',
-  portrait: null, // e.g. '/images/madam-cissy.webp' once supplied
+  portrait: '/images/team/founder-madam-cissy.webp',
   portraitAlt: 'Portrait of Madam Cissy, founder of GPN DIGITAL GENZ',
 }
 
@@ -81,39 +83,39 @@ export const initiatives = [
   {
     title: 'Girls in Technology',
     desc: 'After-school code clubs for secondary school girls, running through the school year.',
-    img: '/images/gp-lead.webp',
-    alt: 'A young woman mentoring three teenage girls around a table with laptops and a robot',
+    img: '/images/programs/holiday-group-photo.webp',
+    alt: 'GPN Digital GenZ girls in technology program group photo',
     lead: true,
   },
   {
-    title: 'Women in Digital Leadership',
-    desc: 'Workshops on leading teams and projects in technology.',
-    img: '/images/gp-2.webp',
-    alt: 'Three African women working together on laptops, PICHA Stock on Pexels',
+    title: 'Holiday Programs',
+    desc: 'Comprehensive bootcamps featuring computer training, sports, baking, crafts, and performing arts.',
+    img: '/images/programs/holiday-baking-1.webp',
+    alt: 'Holiday program participants learning baking skills',
   },
   {
-    title: 'Mentorship',
-    desc: 'Learners paired with women working in the industry.',
-    img: '/images/gp-3.webp',
-    alt: 'Women seated around a table in discussion, Ninthgrid on Unsplash',
+    title: 'Sports & Wellness',
+    desc: 'Netball teams and physical activities promoting health and teamwork.',
+    img: '/images/programs/netball-team-1.webp',
+    alt: 'GPN Digital GenZ netball team members',
   },
   {
     title: 'Digital Skills Empowerment',
-    desc: 'Everyday computer, internet and data skills.',
-    img: '/images/gp-4.webp',
-    alt: 'Three smiling young women in patterned headscarves, abubakar mamman on Pexels',
+    desc: 'Hands-on computer training and internet literacy for all ages.',
+    img: '/images/programs/computer-training-1.webp',
+    alt: 'Computer skills training session in progress',
   },
   {
-    title: 'Innovation and Entrepreneurship',
-    desc: 'Turning an idea into a product and a business.',
-    img: '/images/gp-5.webp',
-    alt: 'African women working together at a long table, PICHA Stock on Pexels',
+    title: 'Arts & Crafts Workshops',
+    desc: 'Creative skills development through bottle crafts, beadwork, and handmade products.',
+    img: '/images/programs/handmade-beaded-crafts.webp',
+    alt: 'Handmade beaded crafts created by program participants',
   },
   {
-    title: 'Confidence and Career Development',
-    desc: 'Interviews, CVs, public speaking and work experience.',
-    img: '/images/gp-6.webp',
-    alt: 'Three women reviewing work on a laptop, Christina Morillo on Pexels',
+    title: 'Mentorship & Leadership',
+    desc: 'Learners paired with women working in the industry for guidance and career development.',
+    img: '/images/team/team-gpn-shirts-1.webp',
+    alt: 'GPN team members and mentors in official shirts',
   },
 ]
 
@@ -245,6 +247,51 @@ export const regions = [
   { id: 'western', name: 'Western', people: 440, girls: 280, communities: 7, sessions: 22 },
 ]
 
+/* Community outreach partnerships */
+export const outreach = {
+  headline: 'PARTNERSHIPS THAT TRANSFORM COMMUNITIES.',
+  intro: 'Through strategic partnerships with community organizations, children\'s homes, and foundations, we bring technology education and life skills to underserved communities across Uganda.',
+  partners: [
+    {
+      name: 'Sanyu Babies\' Home',
+      desc: 'Regular technology training and mentorship visits, providing digital literacy education to children and caregivers.',
+      img: '/images/outreach/sanyu-babies-home-visit-1.webp',
+      alt: 'GPN team at Sanyu Babies Home outreach visit',
+      activities: ['Computer training', 'Digital literacy', 'Mentorship sessions'],
+    },
+    {
+      name: 'Ssebulo Foundation Bulando',
+      desc: 'Holiday programs and Christmas outreach bringing education, supplies, and joy to rural communities.',
+      img: '/images/outreach/christmas-outreach-ssebulo.webp',
+      alt: 'Christmas outreach program with Ssebulo Foundation',
+      activities: ['Holiday bootcamps', 'Community giveback', 'Educational supplies'],
+    },
+    {
+      name: 'Community Distribution Programs',
+      desc: 'Direct support to families and children through distribution of educational materials, technology resources, and essential supplies.',
+      img: '/images/events/community-distribution-1.webp',
+      alt: 'Community distribution event providing supplies to children',
+      activities: ['School supplies', 'Technology resources', 'Community support'],
+    },
+  ],
+  campaigns: [
+    {
+      title: '16 Days of Activism Against Gender Violence',
+      desc: 'Annual advocacy campaign raising awareness and taking action against gender-based violence through education and community mobilization.',
+      img: '/images/activism/16-days-activism-poster-1.webp',
+      alt: '16 Days of Activism campaign poster',
+      impact: 'Reaching communities across Uganda with critical education on preventing gender-based violence',
+    },
+  ],
+}
+
+export const regions = [
+  { id: 'central', name: 'Central', people: 980, girls: 640, communities: 14, sessions: 48 },
+  { id: 'eastern', name: 'Eastern', people: 520, girls: 360, communities: 9, sessions: 26 },
+  { id: 'northern', name: 'Northern', people: 460, girls: 320, communities: 8, sessions: 24 },
+  { id: 'western', name: 'Western', people: 440, girls: 280, communities: 7, sessions: 22 },
+]
+
 export const cities = [
   { name: 'Kampala', x: 423.1, y: 541.4, region: 'central', hub: true },
   { name: 'Jinja', x: 509, y: 530.8, region: 'central' },
@@ -263,59 +310,87 @@ export const cities = [
 export const gallery = [
   {
     id: 'g1',
-    src: '/images/gal-1.webp',
-    alt: 'Four women collaborating around a laptop with folders, Christina Morillo on Pexels',
+    src: '/images/programs/computer-training-1.webp',
+    alt: 'GPN Digital GenZ computer training session with young participants',
     tag: 'Kampala',
-    title: 'Coding club',
+    title: 'Computer Skills Training',
   },
   {
     id: 'g2',
-    src: '/images/gal-5.jpg',
-    alt: 'Three girls assembling a wheeled robot at a table, UK Black Tech on Unsplash',
-    tag: 'Workshop',
-    title: 'Robotics build',
+    src: '/images/outreach/sanyu-babies-home-visit-1.webp',
+    alt: 'GPN team visiting Sanyu Babies Home for community outreach',
+    tag: 'Outreach',
+    title: 'Sanyu Babies Home Partnership',
   },
   {
     id: 'g3',
-    src: '/images/gal-3.webp',
-    alt: 'Three secondary schoolgirls in hijabs reading together, Fatima Yusuf on Unsplash',
-    tag: 'Cohort',
-    title: 'Girls in Technology',
+    src: '/images/programs/netball-team-1.webp',
+    alt: 'GPN Digital GenZ netball team members in action',
+    tag: 'Sports',
+    title: 'Netball Program',
   },
   {
     id: 'g4',
-    src: '/images/gal-4.webp',
-    alt: 'Two women working side by side at a laptop, Kampus Production on Pexels',
-    tag: 'Mbale',
-    title: 'Digital skills',
+    src: '/images/programs/holiday-baking-1.webp',
+    alt: 'Holiday program participants learning baking skills',
+    tag: 'Holiday Program',
+    title: 'Baking Workshop',
   },
   {
     id: 'g5',
-    src: '/images/gal-2.jpg',
-    alt: 'An instructor guiding two learners as they wire a small electronics circuit, Zeal Creative Studios on Pexels',
-    tag: 'Mentorship',
-    title: 'Mentorship circle',
+    src: '/images/programs/dance-performance-1.webp',
+    alt: 'GPN participants showcasing dance performance',
+    tag: 'Arts',
+    title: 'Performing Arts',
   },
   {
     id: 'g6',
-    src: '/images/gal-6.webp',
-    alt: 'Group of young African women standing together outdoors, Kaybee Photography on Pexels',
-    tag: 'Gulu',
-    title: 'Community outreach',
+    src: '/images/events/community-distribution-1.webp',
+    alt: 'Community giveback event distributing supplies',
+    tag: 'Community',
+    title: 'Community Giveback',
   },
   {
     id: 'g7',
-    src: '/images/gal-7.webp',
-    alt: 'Students focused at laptops in a school lab, Mikhail Nilov on Pexels',
-    tag: 'Bootcamp',
-    title: 'Holiday bootcamp',
+    src: '/images/programs/handmade-beaded-crafts.webp',
+    alt: 'Handmade beaded jewelry and crafts by program participants',
+    tag: 'Crafts',
+    title: 'Handmade Crafts',
   },
   {
     id: 'g8',
-    src: '/images/gal-8.webp',
-    alt: 'A woman presenting at a whiteboard to colleagues, PICHA Stock on Pexels',
-    tag: 'Session',
-    title: 'Founder session',
+    src: '/images/activism/16-days-activism-poster-1.webp',
+    alt: '16 Days of Activism Against Gender Violence campaign poster',
+    tag: 'Advocacy',
+    title: 'Gender Violence Activism',
+  },
+  {
+    id: 'g9',
+    src: '/images/programs/holiday-bottle-crafts-1.webp',
+    alt: 'Creative bottle crafts workshop during holiday program',
+    tag: 'Workshop',
+    title: 'Bottle Crafts Workshop',
+  },
+  {
+    id: 'g10',
+    src: '/images/team/team-gpn-shirts-1.webp',
+    alt: 'GPN Digital GenZ team members in official shirts',
+    tag: 'Team',
+    title: 'GPN Team',
+  },
+  {
+    id: 'g11',
+    src: '/images/outreach/christmas-outreach-ssebulo.webp',
+    alt: 'Christmas outreach program with Ssebulo Foundation Bulando',
+    tag: 'Partnership',
+    title: 'Ssebulo Foundation Outreach',
+  },
+  {
+    id: 'g12',
+    src: '/images/programs/holiday-group-photo.webp',
+    alt: 'GPN Digital GenZ holiday program group photo',
+    tag: 'Bootcamp',
+    title: 'Holiday Bootcamp 2026',
   },
 ]
 
@@ -398,6 +473,7 @@ export const footerColumns = [
       { label: 'About', href: '#about' },
       { label: 'Programs', href: '#programs' },
       { label: 'Girl Power', href: '#girl-power' },
+      { label: 'Outreach', href: '#outreach' },
       { label: 'Impact', href: '#impact' },
       { label: 'Gallery', href: '#gallery' },
     ],

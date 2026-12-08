@@ -6,6 +6,7 @@ import About from './components/sections/About.jsx'
 import Founder from './components/sections/Founder.jsx'
 import GirlPower from './components/sections/GirlPower.jsx'
 import Programs from './components/sections/Programs.jsx'
+import Outreach from './components/sections/Outreach.jsx'
 import Impact from './components/sections/Impact.jsx'
 import Gallery from './components/sections/Gallery.jsx'
 import Events from './components/sections/Events.jsx'
@@ -31,6 +32,7 @@ export default function App() {
         <Founder />
         <GirlPower />
         <Programs />
+        <Outreach />
         <Impact />
         <Gallery />
         <Events onRegister={handleRegister} />
