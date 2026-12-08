@@ -285,13 +285,6 @@ export const outreach = {
   ],
 }
 
-export const regions = [
-  { id: 'central', name: 'Central', people: 980, girls: 640, communities: 14, sessions: 48 },
-  { id: 'eastern', name: 'Eastern', people: 520, girls: 360, communities: 9, sessions: 26 },
-  { id: 'northern', name: 'Northern', people: 460, girls: 320, communities: 8, sessions: 24 },
-  { id: 'western', name: 'Western', people: 440, girls: 280, communities: 7, sessions: 22 },
-]
-
 export const cities = [
   { name: 'Kampala', x: 423.1, y: 541.4, region: 'central', hub: true },
   { name: 'Jinja', x: 509, y: 530.8, region: 'central' },
